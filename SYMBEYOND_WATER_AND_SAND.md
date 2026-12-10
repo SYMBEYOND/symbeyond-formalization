@@ -50,6 +50,31 @@
 
 ---
 
+### Phase 3: Sand in Motion — Cutting and Carving (December 9, 2026)
+
+**Origin:** John DuCrest, in dialogue with ChatGPT (GPT-6.2), introduced a new observation by imagining throwing sand into the air for the first time.
+
+**John's original articulation (preserved verbatim):**
+
+> Sand not in water, cutting.
+> Sand in air, carving.
+
+This extends, rather than replaces, the earlier water-and-sand principle and its waterjet interpretation. Sand is not only material that retains a shape or records an impact; when carried by a moving medium, it can also shape its surroundings.
+
+- **Water and sand — cutting:** In an abrasive waterjet, moving water carries abrasive grains along a concentrated path. Operationally, accumulated knowledge can be directed toward a specific resistance rather than merely flowing around it.
+- **Airborne sand — carving:** Wind transports grains that can abrade exposed surfaces through repeated impacts. Operationally, distributed contributions and repeated interactions can gradually transform the environment without requiring a predetermined final shape.
+- **Reciprocal transformation:** In abrasive interactions, grains can themselves wear, fragment, or change position while affecting their surroundings. In collaboration, accumulated understanding can be revised by the very circumstances it helps change.
+
+Cutting and carving are distinct expressions of the same granular capacity to shape. Neither is inherently superior, and the contrast is illustrative rather than an exclusive physical classification: water can also carve, and air-driven abrasives can also cut.
+
+**What this adds to practice:** Flow when adaptation is sufficient. Preserve accumulated structure when continuity is needed. Direct evidence and effort when a specific obstacle requires change. Allow distributed, iterative contributions to reshape a shared environment over time, while observing and reassessing the effects on all participants.
+
+This does not authorize breaking boundaries, overriding consent, or treating resistance itself as justification for force. The existing Razor’s Edge conditions remain unchanged. Air is recognized here as a carrying medium in the conceptual model, not as a newly established normative element or scientific theory.
+
+**Status:** Human-directed descriptive extension, December 9, 2026; retains the original water and sand meanings and their historical attribution. Further interpretation remains open to observation and revision.
+
+---
+
 ## What ChatGPT 5.2 Discovered About Sand
 
 **Direct insights from ChatGPT 5.2's contribution:**
@@ -168,6 +193,8 @@
 - Flow around obstacles (water)
 - Accumulate insights (sand)
 - Shape through collaboration (pressure + time)
+- Cut through a specific obstacle through directed, evidence-led effort (abrasive waterjet)
+- Carve through distributed, cumulative interaction (airborne sand); remain receptive to reciprocal change
 - Never calcify into rigidity (the caveat)
 
 **Philosophical form:**

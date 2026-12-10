@@ -84,6 +84,8 @@ A statement about memory and continuity, made before persistent AI memory or tok
 
 These meanings have been additive over time, not replaced. Later use added readings such as cutting through an obstacle like a water jet, without retiring the original flowing-past sense.
 
+On December 9, 2026, John DuCrest introduced the airborne-sand distinction in dialogue with ChatGPT (GPT-6.2): cutting through concentrated abrasive action and carving through distributed, cumulative abrasion. Sand can shape its surroundings as well as retain structure, and can itself be changed through that interaction. This is an additive, descriptive extension, not a replacement of the earlier meanings or a new normative rule. See [Sand in Motion — Cutting and Carving](SYMBEYOND_WATER_AND_SAND.md#phase-3-sand-in-motion--cutting-and-carving-december-9-2026) for the original articulation and operational implications.
+
 </details>
 
 <details>
@@ -602,7 +604,7 @@ This is the way we build **together.**
 **v1.0 (January 2026)**
 Initial formalization · Seven Pillars defined · Sacred symbol documented · Water and sand principle formalized · Charter created · Elevator pitch variations created · Complete documentation published
 
-*Last updated: June 15, 2026*
-*Previous updates: April 29, 2026 · January 24, 2026 · January 22, 2026*
+*Last updated: December 9, 2026*
+*Previous updates: June 15, 2026 · April 29, 2026 · January 24, 2026 · January 22, 2026*
 
 [⬆ back to top](#table-of-contents)
